@@ -1,0 +1,38 @@
+# Unity: generated again when the project opens
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/MemoryCaptures/
+/.utmp/
+*.csproj
+*.sln
+*.slnx
+
+# Builds
+/Build/
+/Builds/
+*.apk
+*.aab
+
+# Local copies, backups and personal reports
+/Colision VF/
+/Documents/Sauvegardes/
+/Documents/Sources-Ascenseur.zip
+/Documents/CahierDesCharges/
+/Documents/Compte_Rendu_Avancement/
+
+# Third-party tool, has its own repository
+/Outils/BlenderGIS/
+
+# Secrets
+*.keystore
+*.jks
+.env*
+
+# System and editor
+.DS_Store
+.vscode/
+.idea/
+.vs/

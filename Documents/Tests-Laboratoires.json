@@ -1,0 +1,886 @@
+{
+  "mode": "EditMode",
+  "summary": {
+    "total": 97,
+    "passed": 97,
+    "failed": 0,
+    "skipped": 0,
+    "durationSeconds": 1.4819817,
+    "resultState": "Passed"
+  },
+  "results": [
+    {
+      "name": "AntiTunnelingSurParoiFine",
+      "fullName": "CollisionPlaques.Tests.CollisionCorpsMathTests.AntiTunnelingSurParoiFine",
+      "state": "Passed",
+      "durationSeconds": 0.0179835,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "ArretNetFaceAuMur",
+      "fullName": "CollisionPlaques.Tests.CollisionCorpsMathTests.ArretNetFaceAuMur",
+      "state": "Passed",
+      "durationSeconds": 0.0002728,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "CorrectionHorizontaleIgnoreSolRampeEtPlafond",
+      "fullName": "CollisionPlaques.Tests.CollisionCorpsMathTests.CorrectionHorizontaleIgnoreSolRampeEtPlafond",
+      "state": "Passed",
+      "durationSeconds": 0.0016924,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "EloignementDuMurNonBloque",
+      "fullName": "CollisionPlaques.Tests.CollisionCorpsMathTests.EloignementDuMurNonBloque",
+      "state": "Passed",
+      "durationSeconds": 0.0000784,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "GlissementEnDiagonaleLeLongDuMur",
+      "fullName": "CollisionPlaques.Tests.CollisionCorpsMathTests.GlissementEnDiagonaleLeLongDuMur",
+      "state": "Passed",
+      "durationSeconds": 0.0020351,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "MaintienDansCabineEtCoins",
+      "fullName": "CollisionPlaques.Tests.CollisionCorpsMathTests.MaintienDansCabineEtCoins",
+      "state": "Passed",
+      "durationSeconds": 0.0003849,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "MaintienDansCabineTournee",
+      "fullName": "CollisionPlaques.Tests.CollisionCorpsMathTests.MaintienDansCabineTournee",
+      "state": "Passed",
+      "durationSeconds": 0.0001117,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "AuContact_LeJointEstFerme_SansEpaississement",
+      "fullName": "CollisionPlaques.Tests.CollisionModelTests.AuContact_LeJointEstFerme_SansEpaississement",
+      "state": "Passed",
+      "durationSeconds": 0.0005519,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "EtatInitial_LaCoupeNEstPasDeformee",
+      "fullName": "CollisionPlaques.Tests.CollisionModelTests.EtatInitial_LaCoupeNEstPasDeformee",
+      "state": "Passed",
+      "durationSeconds": 0.0000952,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "FinDeCollision_CrouteDoubleeAuContact",
+      "fullName": "CollisionPlaques.Tests.CollisionModelTests.FinDeCollision_CrouteDoubleeAuContact",
+      "state": "Passed",
+      "durationSeconds": 0.0000982,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "FinDeCollision_IsostasieAiry_ReliefEtRacine",
+      "fullName": "CollisionPlaques.Tests.CollisionModelTests.FinDeCollision_IsostasieAiry_ReliefEtRacine",
+      "state": "Passed",
+      "durationSeconds": 0.0000604,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "HorsZoneDeformee_EpaisseurInchangee",
+      "fullName": "CollisionPlaques.Tests.CollisionModelTests.HorsZoneDeformee_EpaisseurInchangee",
+      "state": "Passed",
+      "durationSeconds": 0.0000546,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "ProgressionReversible_MemeResultatEnAvancantOuEnReculant",
+      "fullName": "CollisionPlaques.Tests.CollisionModelTests.ProgressionReversible_MemeResultatEnAvancantOuEnReculant",
+      "state": "Passed",
+      "durationSeconds": 0.000109,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "ReliefCroissant_AuCoursDeLaCollision",
+      "fullName": "CollisionPlaques.Tests.CollisionModelTests.ReliefCroissant_AuCoursDeLaCollision",
+      "state": "Passed",
+      "durationSeconds": 0.0000905,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "TranslationCommunePuisChangementDePrise_SansSaut",
+      "fullName": "CollisionPlaques.Tests.EditMode.ConvergenceManuelleTests.TranslationCommunePuisChangementDePrise_SansSaut",
+      "state": "Passed",
+      "durationSeconds": 0.0072123,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "TremblementFiltre_MouvementLentConserve",
+      "fullName": "CollisionPlaques.Tests.EditMode.ConvergenceManuelleTests.TremblementFiltre_MouvementLentConserve",
+      "state": "Passed",
+      "durationSeconds": 0.0007915,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "UneOuDeuxMains_MemeCourseEtRetour(True,False)",
+      "fullName": "CollisionPlaques.Tests.EditMode.ConvergenceManuelleTests.UneOuDeuxMains_MemeCourseEtRetour(True,False)",
+      "state": "Passed",
+      "durationSeconds": 0.0002582,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "UneOuDeuxMains_MemeCourseEtRetour(False,True)",
+      "fullName": "CollisionPlaques.Tests.EditMode.ConvergenceManuelleTests.UneOuDeuxMains_MemeCourseEtRetour(False,True)",
+      "state": "Passed",
+      "durationSeconds": 0.0000392,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "UneOuDeuxMains_MemeCourseEtRetour(True,True)",
+      "fullName": "CollisionPlaques.Tests.EditMode.ConvergenceManuelleTests.UneOuDeuxMains_MemeCourseEtRetour(True,True)",
+      "state": "Passed",
+      "durationSeconds": 0.000047,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "Age_DuDepartAAujourdhui",
+      "fullName": "CollisionPlaques.Tests.EditMode.CroissanceReliefTests.Age_DuDepartAAujourdhui",
+      "state": "Passed",
+      "durationSeconds": 0.0002325,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "Altitude_AutourDeLaBase",
+      "fullName": "CollisionPlaques.Tests.EditMode.CroissanceReliefTests.Altitude_AutourDeLaBase",
+      "state": "Passed",
+      "durationSeconds": 0.0000876,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "EchelleNordSud_PlusLargeAvantPuisReelle",
+      "fullName": "CollisionPlaques.Tests.EditMode.CroissanceReliefTests.EchelleNordSud_PlusLargeAvantPuisReelle",
+      "state": "Passed",
+      "durationSeconds": 0.0000942,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "FacteurHauteur_BorneEtProportionnel",
+      "fullName": "CollisionPlaques.Tests.EditMode.CroissanceReliefTests.FacteurHauteur_BorneEtProportionnel",
+      "state": "Passed",
+      "durationSeconds": 0.0000958,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "ContourAuRepos_EgalLaCoupeInitiale",
+      "fullName": "CollisionPlaques.Tests.EditMode.InstantMemoriseTests.ContourAuRepos_EgalLaCoupeInitiale",
+      "state": "Passed",
+      "durationSeconds": 0.000302,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "ContourEnFinDeCollision_ReliefEtRacineAuContact",
+      "fullName": "CollisionPlaques.Tests.EditMode.InstantMemoriseTests.ContourEnFinDeCollision_ReliefEtRacineAuContact",
+      "state": "Passed",
+      "durationSeconds": 0.000111,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "Memoriser_GardeLesValeursDeLInstantA",
+      "fullName": "CollisionPlaques.Tests.EditMode.InstantMemoriseTests.Memoriser_GardeLesValeursDeLInstantA",
+      "state": "Passed",
+      "durationSeconds": 0.0005829,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "Unites_KmReelsOuCm",
+      "fullName": "CollisionPlaques.Tests.EditMode.InstantMemoriseTests.Unites_KmReelsOuCm",
+      "state": "Passed",
+      "durationSeconds": 0.0000625,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "AutresParametres_DernierSegmentPartiel",
+      "fullName": "CollisionPlaques.Tests.EditMode.MissionRacineTests.AutresParametres_DernierSegmentPartiel",
+      "state": "Passed",
+      "durationSeconds": 0.0004695,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "BilanAuContact_SansModifierLaProgressionPartagee",
+      "fullName": "CollisionPlaques.Tests.EditMode.MissionRacineTests.BilanAuContact_SansModifierLaProgressionPartagee",
+      "state": "Passed",
+      "durationSeconds": 0.000132,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "EntreesInvalides_NeFontPasProgresserLaMission",
+      "fullName": "CollisionPlaques.Tests.EditMode.MissionRacineTests.EntreesInvalides_NeFontPasProgresserLaMission",
+      "state": "Passed",
+      "durationSeconds": 0.0013016,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "PredictionFigee_DeuxRelevesPuisRejeu(0.0f)",
+      "fullName": "CollisionPlaques.Tests.EditMode.MissionRacineTests.PredictionFigee_DeuxRelevesPuisRejeu(0.0f)",
+      "state": "Passed",
+      "durationSeconds": 0.0002706,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "PredictionFigee_DeuxRelevesPuisRejeu(35.0f)",
+      "fullName": "CollisionPlaques.Tests.EditMode.MissionRacineTests.PredictionFigee_DeuxRelevesPuisRejeu(35.0f)",
+      "state": "Passed",
+      "durationSeconds": 0.0000328,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "Regle_CinqHauteursDeReliefRejoignentLaBaseDuProfil(25.0f)",
+      "fullName": "CollisionPlaques.Tests.EditMode.MissionRacineTests.Regle_CinqHauteursDeReliefRejoignentLaBaseDuProfil(25.0f)",
+      "state": "Passed",
+      "durationSeconds": 0.0005394,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "Regle_CinqHauteursDeReliefRejoignentLaBaseDuProfil(50.0f)",
+      "fullName": "CollisionPlaques.Tests.EditMode.MissionRacineTests.Regle_CinqHauteursDeReliefRejoignentLaBaseDuProfil(50.0f)",
+      "state": "Passed",
+      "durationSeconds": 0.0000633,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "SansEpaississement_RegleVide",
+      "fullName": "CollisionPlaques.Tests.EditMode.MissionRacineTests.SansEpaississement_RegleVide",
+      "state": "Passed",
+      "durationSeconds": 0.0001229,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "GrilleTronqueeRefusee",
+      "fullName": "CollisionPlaques.Tests.EditMode.ReliefReelTests.GrilleTronqueeRefusee",
+      "state": "Passed",
+      "durationSeconds": 0.0003834,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "LectureEtInterpolation",
+      "fullName": "CollisionPlaques.Tests.EditMode.ReliefReelTests.LectureEtInterpolation",
+      "state": "Passed",
+      "durationSeconds": 0.0003166,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "PlanHorizontalEtPlanVertical",
+      "fullName": "CollisionPlaques.Tests.EditMode.ReliefReelTests.PlanHorizontalEtPlanVertical",
+      "state": "Passed",
+      "durationSeconds": 0.0004352,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "PlanPentantVersEst",
+      "fullName": "CollisionPlaques.Tests.EditMode.ReliefReelTests.PlanPentantVersEst",
+      "state": "Passed",
+      "durationSeconds": 0.0001581,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "PlanPentantVersSud",
+      "fullName": "CollisionPlaques.Tests.EditMode.ReliefReelTests.PlanPentantVersSud",
+      "state": "Passed",
+      "durationSeconds": 0.0000956,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "ProfilRemplitSansAllouerEtDonneMinMax",
+      "fullName": "CollisionPlaques.Tests.EditMode.ReliefReelTests.ProfilRemplitSansAllouerEtDonneMinMax",
+      "state": "Passed",
+      "durationSeconds": 0.0002476,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "CollisionsIndependantesDuModeleEtDesAutresReglages",
+      "fullName": "CollisionPlaques.Tests.LaboratoireIsostasieTests.CollisionsIndependantesDuModeleEtDesAutresReglages",
+      "state": "Passed",
+      "durationSeconds": 0.004726,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "DensitesModifientLaRepartitionSansChangerLeTemoin",
+      "fullName": "CollisionPlaques.Tests.LaboratoireIsostasieTests.DensitesModifientLaRepartitionSansChangerLeTemoin",
+      "state": "Passed",
+      "durationSeconds": 0.0006177,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "EquilibreManuelConserveEpaisseurEtEgaliseMasses",
+      "fullName": "CollisionPlaques.Tests.LaboratoireIsostasieTests.EquilibreManuelConserveEpaisseurEtEgaliseMasses",
+      "state": "Passed",
+      "durationSeconds": 0.0004786,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "ErosionPuisRebondConserventLaPerteDeRoche",
+      "fullName": "CollisionPlaques.Tests.LaboratoireIsostasieTests.ErosionPuisRebondConserventLaPerteDeRoche",
+      "state": "Passed",
+      "durationSeconds": 0.0004955,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "EnPause_LaProgressionNAvancePas",
+      "fullName": "CollisionPlaques.Tests.LecteurEtTexteTests.EnPause_LaProgressionNAvancePas",
+      "state": "Passed",
+      "durationSeconds": 0.0006841,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "Fin_SArreteA100_EtRelanceDepuisZero",
+      "fullName": "CollisionPlaques.Tests.LecteurEtTexteTests.Fin_SArreteA100_EtRelanceDepuisZero",
+      "state": "Passed",
+      "durationSeconds": 0.0003612,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "Lecture_AvanceProportionnellementAuTemps",
+      "fullName": "CollisionPlaques.Tests.LecteurEtTexteTests.Lecture_AvanceProportionnellementAuTemps",
+      "state": "Passed",
+      "durationSeconds": 0.0002117,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "Pause_FigeLInstantPourComparer",
+      "fullName": "CollisionPlaques.Tests.LecteurEtTexteTests.Pause_FigeLInstantPourComparer",
+      "state": "Passed",
+      "durationSeconds": 0.0002389,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "PlacementManuel_MetEnPause_EtBorne",
+      "fullName": "CollisionPlaques.Tests.LecteurEtTexteTests.PlacementManuel_MetEnPause_EtBorne",
+      "state": "Passed",
+      "durationSeconds": 0.0002561,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "TexteNombre_PrefixeEtSuffixe",
+      "fullName": "CollisionPlaques.Tests.LecteurEtTexteTests.TexteNombre_PrefixeEtSuffixe",
+      "state": "Passed",
+      "durationSeconds": 0.0006951,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "TexteNombre_VirguleFrancaise(3.5f,1,\"3,5\")",
+      "fullName": "CollisionPlaques.Tests.LecteurEtTexteTests.TexteNombre_VirguleFrancaise(3.5f,1,\"3,5\")",
+      "state": "Passed",
+      "durationSeconds": 0.0008414,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "TexteNombre_VirguleFrancaise(17.5f,1,\"17,5\")",
+      "fullName": "CollisionPlaques.Tests.LecteurEtTexteTests.TexteNombre_VirguleFrancaise(17.5f,1,\"17,5\")",
+      "state": "Passed",
+      "durationSeconds": 0.0001416,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "TexteNombre_VirguleFrancaise(0.0f,1,\"0,0\")",
+      "fullName": "CollisionPlaques.Tests.LecteurEtTexteTests.TexteNombre_VirguleFrancaise(0.0f,1,\"0,0\")",
+      "state": "Passed",
+      "durationSeconds": 0.0001017,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "TexteNombre_VirguleFrancaise(30.0f,0,\"30\")",
+      "fullName": "CollisionPlaques.Tests.LecteurEtTexteTests.TexteNombre_VirguleFrancaise(30.0f,0,\"30\")",
+      "state": "Passed",
+      "durationSeconds": 0.0000909,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "TexteNombre_VirguleFrancaise(100.0f,0,\"100\")",
+      "fullName": "CollisionPlaques.Tests.LecteurEtTexteTests.TexteNombre_VirguleFrancaise(100.0f,0,\"100\")",
+      "state": "Passed",
+      "durationSeconds": 0.0001076,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "TexteNombre_VirguleFrancaise(2.04f,1,\"2,0\")",
+      "fullName": "CollisionPlaques.Tests.LecteurEtTexteTests.TexteNombre_VirguleFrancaise(2.04f,1,\"2,0\")",
+      "state": "Passed",
+      "durationSeconds": 0.0000785,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "TexteNombre_VirguleFrancaise(-1.25f,2,\"-1,25\")",
+      "fullName": "CollisionPlaques.Tests.LecteurEtTexteTests.TexteNombre_VirguleFrancaise(-1.25f,2,\"-1,25\")",
+      "state": "Passed",
+      "durationSeconds": 0.0000746,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "AucunSonSansGain",
+      "fullName": "CollisionPlaques.Tests.ObservationsCoupeTests.AucunSonSansGain",
+      "state": "Passed",
+      "durationSeconds": 0.001407,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "BornesDeLaTable(0.45f,-0.05f,0.45f)",
+      "fullName": "CollisionPlaques.Tests.ObservationsCoupeTests.BornesDeLaTable(0.45f,-0.05f,0.45f)",
+      "state": "Passed",
+      "durationSeconds": 0.0005708,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "BornesDeLaTable(0.75f,0.05f,0.8f)",
+      "fullName": "CollisionPlaques.Tests.ObservationsCoupeTests.BornesDeLaTable(0.75f,0.05f,0.8f)",
+      "state": "Passed",
+      "durationSeconds": 0.0000772,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "BornesDeLaTable(1.4f,0.05f,1.4f)",
+      "fullName": "CollisionPlaques.Tests.ObservationsCoupeTests.BornesDeLaTable(1.4f,0.05f,1.4f)",
+      "state": "Passed",
+      "durationSeconds": 0.0000582,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "ChevauchementUniquementApresContact",
+      "fullName": "CollisionPlaques.Tests.ObservationsCoupeTests.ChevauchementUniquementApresContact",
+      "state": "Passed",
+      "durationSeconds": 0.0012114,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "MarqueursSurLesBords(0.0f,0.01f)",
+      "fullName": "CollisionPlaques.Tests.ObservationsCoupeTests.MarqueursSurLesBords(0.0f,0.01f)",
+      "state": "Passed",
+      "durationSeconds": 0.0006288,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "MarqueursSurLesBords(0.3f,0.0f)",
+      "fullName": "CollisionPlaques.Tests.ObservationsCoupeTests.MarqueursSurLesBords(0.3f,0.0f)",
+      "state": "Passed",
+      "durationSeconds": 0.0001226,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "MarqueursSurLesBords(1.0f,0.0f)",
+      "fullName": "CollisionPlaques.Tests.ObservationsCoupeTests.MarqueursSurLesBords(1.0f,0.0f)",
+      "state": "Passed",
+      "durationSeconds": 0.0000614,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "RaccourcissementLocalDistinctDeLaMoyenne(0.3f,0.0f)",
+      "fullName": "CollisionPlaques.Tests.ObservationsCoupeTests.RaccourcissementLocalDistinctDeLaMoyenne(0.3f,0.0f)",
+      "state": "Passed",
+      "durationSeconds": 0.0006759,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "RaccourcissementLocalDistinctDeLaMoyenne(0.65f,0.333333f)",
+      "fullName": "CollisionPlaques.Tests.ObservationsCoupeTests.RaccourcissementLocalDistinctDeLaMoyenne(0.65f,0.333333f)",
+      "state": "Passed",
+      "durationSeconds": 0.0001044,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "RaccourcissementLocalDistinctDeLaMoyenne(1.0f,0.5f)",
+      "fullName": "CollisionPlaques.Tests.ObservationsCoupeTests.RaccourcissementLocalDistinctDeLaMoyenne(1.0f,0.5f)",
+      "state": "Passed",
+      "durationSeconds": 0.0000742,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "AvantLeContact_PasDeRelief",
+      "fullName": "CollisionPlaques.Tests.PaysageCreteTests.AvantLeContact_PasDeRelief",
+      "state": "Passed",
+      "durationSeconds": 0.0006343,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "Enveloppe_BorneeEtPositive",
+      "fullName": "CollisionPlaques.Tests.PaysageCreteTests.Enveloppe_BorneeEtPositive",
+      "state": "Passed",
+      "durationSeconds": 0.0005367,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "Enveloppe_ModuleLaHauteur_SansToucherAuRepos",
+      "fullName": "CollisionPlaques.Tests.PaysageCreteTests.Enveloppe_ModuleLaHauteur_SansToucherAuRepos",
+      "state": "Passed",
+      "durationSeconds": 0.0004998,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "FinDeCollision_CreteEtRacineSuiventLeModele",
+      "fullName": "CollisionPlaques.Tests.PaysageCreteTests.FinDeCollision_CreteEtRacineSuiventLeModele",
+      "state": "Passed",
+      "durationSeconds": 0.0006196,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "ContourEtFaceCoincidentSurLesDeuxBlocs",
+      "fullName": "CollisionPlaques.Tests.ProfilAscenseurTests.ContourEtFaceCoincidentSurLesDeuxBlocs",
+      "state": "Passed",
+      "durationSeconds": 0.0140496,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "EchelleEtRacineDistinctesDeLaProfondeur",
+      "fullName": "CollisionPlaques.Tests.ProfilAscenseurTests.EchelleEtRacineDistinctesDeLaProfondeur",
+      "state": "Passed",
+      "durationSeconds": 0.0004073,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "ProfondeursDepuisLaSurface(0.0f,35.0f)",
+      "fullName": "CollisionPlaques.Tests.ProfilAscenseurTests.ProfondeursDepuisLaSurface(0.0f,35.0f)",
+      "state": "Passed",
+      "durationSeconds": 0.0003695,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "ProfondeursDepuisLaSurface(0.3f,35.0f)",
+      "fullName": "CollisionPlaques.Tests.ProfilAscenseurTests.ProfondeursDepuisLaSurface(0.3f,35.0f)",
+      "state": "Passed",
+      "durationSeconds": 0.000103,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "ProfondeursDepuisLaSurface(0.65f,52.5f)",
+      "fullName": "CollisionPlaques.Tests.ProfilAscenseurTests.ProfondeursDepuisLaSurface(0.65f,52.5f)",
+      "state": "Passed",
+      "durationSeconds": 0.0000745,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "ProfondeursDepuisLaSurface(1.0f,70.0f)",
+      "fullName": "CollisionPlaques.Tests.ProfilAscenseurTests.ProfondeursDepuisLaSurface(1.0f,70.0f)",
+      "state": "Passed",
+      "durationSeconds": 0.0000675,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "UneVariationDuModeleNeDeplacePasLaCabine",
+      "fullName": "CollisionPlaques.Tests.ProfilAscenseurTests.UneVariationDuModeleNeDeplacePasLaCabine",
+      "state": "Passed",
+      "durationSeconds": 0.0006126,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "VitesseConstanteArretPuisRetourSansDepassement",
+      "fullName": "CollisionPlaques.Tests.ProfilAscenseurTests.VitesseConstanteArretPuisRetourSansDepassement",
+      "state": "Passed",
+      "durationSeconds": 0.0005445,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "CarottageAuCentre(0.0f,35.0f)",
+      "fullName": "CollisionPlaques.Tests.ProfilScannerTests.CarottageAuCentre(0.0f,35.0f)",
+      "state": "Passed",
+      "durationSeconds": 0.0026604,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "CarottageAuCentre(0.3f,35.0f)",
+      "fullName": "CollisionPlaques.Tests.ProfilScannerTests.CarottageAuCentre(0.3f,35.0f)",
+      "state": "Passed",
+      "durationSeconds": 0.0005576,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "CarottageAuCentre(0.65f,52.5f)",
+      "fullName": "CollisionPlaques.Tests.ProfilScannerTests.CarottageAuCentre(0.65f,52.5f)",
+      "state": "Passed",
+      "durationSeconds": 0.0005916,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "CarottageAuCentre(1.0f,70.0f)",
+      "fullName": "CollisionPlaques.Tests.ProfilScannerTests.CarottageAuCentre(1.0f,70.0f)",
+      "state": "Passed",
+      "durationSeconds": 0.0006078,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "LaSondeSuitLaMatiereSurLesDeuxFlancs",
+      "fullName": "CollisionPlaques.Tests.ProfilScannerTests.LaSondeSuitLaMatiereSurLesDeuxFlancs",
+      "state": "Passed",
+      "durationSeconds": 0.0011882,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "LeJointNeProduitPasUneCarotteDansLeVide",
+      "fullName": "CollisionPlaques.Tests.ProfilScannerTests.LeJointNeProduitPasUneCarotteDansLeVide",
+      "state": "Passed",
+      "durationSeconds": 0.0003583,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "LePlateauConserveLesTroisDerniersPrelevements",
+      "fullName": "CollisionPlaques.Tests.ProfilScannerTests.LePlateauConserveLesTroisDerniersPrelevements",
+      "state": "Passed",
+      "durationSeconds": 0.0011295,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "LesCourbesReproduisentLaCoupeSansDeplacerLeTemps(-0.48f)",
+      "fullName": "CollisionPlaques.Tests.ProfilScannerTests.LesCourbesReproduisentLaCoupeSansDeplacerLeTemps(-0.48f)",
+      "state": "Passed",
+      "durationSeconds": 0.0009116,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "LesCourbesReproduisentLaCoupeSansDeplacerLeTemps(0.0f)",
+      "fullName": "CollisionPlaques.Tests.ProfilScannerTests.LesCourbesReproduisentLaCoupeSansDeplacerLeTemps(0.0f)",
+      "state": "Passed",
+      "durationSeconds": 0.0006133,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "LesCourbesReproduisentLaCoupeSansDeplacerLeTemps(0.18f)",
+      "fullName": "CollisionPlaques.Tests.ProfilScannerTests.LesCourbesReproduisentLaCoupeSansDeplacerLeTemps(0.18f)",
+      "state": "Passed",
+      "durationSeconds": 0.0004658,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "LesCourbesReproduisentLaCoupeSansDeplacerLeTemps(1.0f)",
+      "fullName": "CollisionPlaques.Tests.ProfilScannerTests.LesCourbesReproduisentLaCoupeSansDeplacerLeTemps(1.0f)",
+      "state": "Passed",
+      "durationSeconds": 0.0006032,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "Quiz_BonnesReponsesLuesDansLeModele_SansChangerLaProgression",
+      "fullName": "CollisionPlaques.Tests.QuizCollisionTests.Quiz_BonnesReponsesLuesDansLeModele_SansChangerLaProgression",
+      "state": "Passed",
+      "durationSeconds": 0.0015726,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "Quiz_Score_EtEnchainement",
+      "fullName": "CollisionPlaques.Tests.QuizCollisionTests.Quiz_Score_EtEnchainement",
+      "state": "Passed",
+      "durationSeconds": 0.0003122,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "Raccourcissement_Croissant",
+      "fullName": "CollisionPlaques.Tests.QuizCollisionTests.Raccourcissement_Croissant",
+      "state": "Passed",
+      "durationSeconds": 0.000442,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "Raccourcissement_FinDeCollision_Cloche_cos2",
+      "fullName": "CollisionPlaques.Tests.QuizCollisionTests.Raccourcissement_FinDeCollision_Cloche_cos2",
+      "state": "Passed",
+      "durationSeconds": 0.0001086,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    },
+    {
+      "name": "Raccourcissement_NulAvantLeContact",
+      "fullName": "CollisionPlaques.Tests.QuizCollisionTests.Raccourcissement_NulAvantLeContact",
+      "state": "Passed",
+      "durationSeconds": 0.0000562,
+      "message": null,
+      "stackTrace": null,
+      "output": ""
+    }
+  ]
+}

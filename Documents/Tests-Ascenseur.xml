@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="51" result="Passed" total="51" passed="51" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.0316586">
+  <test-suite type="TestSuite" id="1000" name="VR_Base_Template" fullname="VR_Base_Template" runstate="Runnable" testcasecount="51" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.031659" total="51" passed="51" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1062" name="CollisionPlaques.Tests.EditMode.dll" fullname="/Users/ahmedyassine/VR_Base_Template/Library/ScriptAssemblies/CollisionPlaques.Tests.EditMode.dll" runstate="Runnable" testcasecount="51" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.028201" total="51" passed="51" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="5982" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1063" name="CollisionPlaques" fullname="CollisionPlaques" runstate="Runnable" testcasecount="51" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.027772" total="51" passed="51" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1064" name="Tests" fullname="CollisionPlaques.Tests" runstate="Runnable" testcasecount="51" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.027291" total="51" passed="51" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="CollisionModelTests" fullname="CollisionPlaques.Tests.CollisionModelTests" classname="CollisionPlaques.Tests.CollisionModelTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.012586" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1003" name="AuContact_LeJointEstFerme_SansEpaississement" fullname="CollisionPlaques.Tests.CollisionModelTests.AuContact_LeJointEstFerme_SansEpaississement" methodname="AuContact_LeJointEstFerme_SansEpaississement" classname="CollisionPlaques.Tests.CollisionModelTests" runstate="Runnable" seed="1916385413" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.004862" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1002" name="EtatInitial_LaCoupeNEstPasDeformee" fullname="CollisionPlaques.Tests.CollisionModelTests.EtatInitial_LaCoupeNEstPasDeformee" methodname="EtatInitial_LaCoupeNEstPasDeformee" classname="CollisionPlaques.Tests.CollisionModelTests" runstate="Runnable" seed="136488357" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000100" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1004" name="FinDeCollision_CrouteDoubleeAuContact" fullname="CollisionPlaques.Tests.CollisionModelTests.FinDeCollision_CrouteDoubleeAuContact" methodname="FinDeCollision_CrouteDoubleeAuContact" classname="CollisionPlaques.Tests.CollisionModelTests" runstate="Runnable" seed="1200768449" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000080" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1005" name="FinDeCollision_IsostasieAiry_ReliefEtRacine" fullname="CollisionPlaques.Tests.CollisionModelTests.FinDeCollision_IsostasieAiry_ReliefEtRacine" methodname="FinDeCollision_IsostasieAiry_ReliefEtRacine" classname="CollisionPlaques.Tests.CollisionModelTests" runstate="Runnable" seed="667608130" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000050" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1006" name="HorsZoneDeformee_EpaisseurInchangee" fullname="CollisionPlaques.Tests.CollisionModelTests.HorsZoneDeformee_EpaisseurInchangee" methodname="HorsZoneDeformee_EpaisseurInchangee" classname="CollisionPlaques.Tests.CollisionModelTests" runstate="Runnable" seed="2055076007" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000046" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1007" name="ProgressionReversible_MemeResultatEnAvancantOuEnReculant" fullname="CollisionPlaques.Tests.CollisionModelTests.ProgressionReversible_MemeResultatEnAvancantOuEnReculant" methodname="ProgressionReversible_MemeResultatEnAvancantOuEnReculant" classname="CollisionPlaques.Tests.CollisionModelTests" runstate="Runnable" seed="969636465" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000064" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1008" name="ReliefCroissant_AuCoursDeLaCollision" fullname="CollisionPlaques.Tests.CollisionModelTests.ReliefCroissant_AuCoursDeLaCollision" methodname="ReliefCroissant_AuCoursDeLaCollision" classname="CollisionPlaques.Tests.CollisionModelTests" runstate="Runnable" seed="1364945514" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.001144" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestSuite" id="1065" name="EditMode" fullname="CollisionPlaques.Tests.EditMode" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.005048" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1045" name="CroissanceReliefTests" fullname="CollisionPlaques.Tests.EditMode.CroissanceReliefTests" classname="CollisionPlaques.Tests.EditMode.CroissanceReliefTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000737" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1048" name="Age_DuDepartAAujourdhui" fullname="CollisionPlaques.Tests.EditMode.CroissanceReliefTests.Age_DuDepartAAujourdhui" methodname="Age_DuDepartAAujourdhui" classname="CollisionPlaques.Tests.EditMode.CroissanceReliefTests" runstate="Runnable" seed="1701977652" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000107" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1049" name="Altitude_AutourDeLaBase" fullname="CollisionPlaques.Tests.EditMode.CroissanceReliefTests.Altitude_AutourDeLaBase" methodname="Altitude_AutourDeLaBase" classname="CollisionPlaques.Tests.EditMode.CroissanceReliefTests" runstate="Runnable" seed="1618863300" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000048" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1047" name="EchelleNordSud_PlusLargeAvantPuisReelle" fullname="CollisionPlaques.Tests.EditMode.CroissanceReliefTests.EchelleNordSud_PlusLargeAvantPuisReelle" methodname="EchelleNordSud_PlusLargeAvantPuisReelle" classname="CollisionPlaques.Tests.EditMode.CroissanceReliefTests" runstate="Runnable" seed="1353435217" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000052" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1046" name="FacteurHauteur_BorneEtProportionnel" fullname="CollisionPlaques.Tests.EditMode.CroissanceReliefTests.FacteurHauteur_BorneEtProportionnel" methodname="FacteurHauteur_BorneEtProportionnel" classname="CollisionPlaques.Tests.EditMode.CroissanceReliefTests" runstate="Runnable" seed="1646445048" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000055" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1050" name="InstantMemoriseTests" fullname="CollisionPlaques.Tests.EditMode.InstantMemoriseTests" classname="CollisionPlaques.Tests.EditMode.InstantMemoriseTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.001425" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1051" name="ContourAuRepos_EgalLaCoupeInitiale" fullname="CollisionPlaques.Tests.EditMode.InstantMemoriseTests.ContourAuRepos_EgalLaCoupeInitiale" methodname="ContourAuRepos_EgalLaCoupeInitiale" classname="CollisionPlaques.Tests.EditMode.InstantMemoriseTests" runstate="Runnable" seed="1791763590" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000232" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1052" name="ContourEnFinDeCollision_ReliefEtRacineAuContact" fullname="CollisionPlaques.Tests.EditMode.InstantMemoriseTests.ContourEnFinDeCollision_ReliefEtRacineAuContact" methodname="ContourEnFinDeCollision_ReliefEtRacineAuContact" classname="CollisionPlaques.Tests.EditMode.InstantMemoriseTests" runstate="Runnable" seed="1195903387" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000066" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1053" name="Memoriser_GardeLesValeursDeLInstantA" fullname="CollisionPlaques.Tests.EditMode.InstantMemoriseTests.Memoriser_GardeLesValeursDeLInstantA" methodname="Memoriser_GardeLesValeursDeLInstantA" classname="CollisionPlaques.Tests.EditMode.InstantMemoriseTests" runstate="Runnable" seed="1303268072" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000596" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1054" name="Unites_KmReelsOuCm" fullname="CollisionPlaques.Tests.EditMode.InstantMemoriseTests.Unites_KmReelsOuCm" methodname="Unites_KmReelsOuCm" classname="CollisionPlaques.Tests.EditMode.InstantMemoriseTests" runstate="Runnable" seed="596744762" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000048" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1055" name="ReliefReelTests" fullname="CollisionPlaques.Tests.EditMode.ReliefReelTests" classname="CollisionPlaques.Tests.EditMode.ReliefReelTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.002261" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1058" name="GrilleTronqueeRefusee" fullname="CollisionPlaques.Tests.EditMode.ReliefReelTests.GrilleTronqueeRefusee" methodname="GrilleTronqueeRefusee" classname="CollisionPlaques.Tests.EditMode.ReliefReelTests" runstate="Runnable" seed="1911995692" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000646" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1056" name="LectureEtInterpolation" fullname="CollisionPlaques.Tests.EditMode.ReliefReelTests.LectureEtInterpolation" methodname="LectureEtInterpolation" classname="CollisionPlaques.Tests.EditMode.ReliefReelTests" runstate="Runnable" seed="944852498" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000310" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1059" name="PlanHorizontalEtPlanVertical" fullname="CollisionPlaques.Tests.EditMode.ReliefReelTests.PlanHorizontalEtPlanVertical" methodname="PlanHorizontalEtPlanVertical" classname="CollisionPlaques.Tests.EditMode.ReliefReelTests" runstate="Runnable" seed="285045341" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000307" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1060" name="PlanPentantVersEst" fullname="CollisionPlaques.Tests.EditMode.ReliefReelTests.PlanPentantVersEst" methodname="PlanPentantVersEst" classname="CollisionPlaques.Tests.EditMode.ReliefReelTests" runstate="Runnable" seed="748717589" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000144" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1061" name="PlanPentantVersSud" fullname="CollisionPlaques.Tests.EditMode.ReliefReelTests.PlanPentantVersSud" methodname="PlanPentantVersSud" classname="CollisionPlaques.Tests.EditMode.ReliefReelTests" runstate="Runnable" seed="845911035" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000060" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1057" name="ProfilRemplitSansAllouerEtDonneMinMax" fullname="CollisionPlaques.Tests.EditMode.ReliefReelTests.ProfilRemplitSansAllouerEtDonneMinMax" methodname="ProfilRemplitSansAllouerEtDonneMinMax" classname="CollisionPlaques.Tests.EditMode.ReliefReelTests" runstate="Runnable" seed="713981916" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000137" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1009" name="LecteurEtTexteTests" fullname="CollisionPlaques.Tests.LecteurEtTexteTests" classname="CollisionPlaques.Tests.LecteurEtTexteTests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.001965" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1010" name="EnPause_LaProgressionNAvancePas" fullname="CollisionPlaques.Tests.LecteurEtTexteTests.EnPause_LaProgressionNAvancePas" methodname="EnPause_LaProgressionNAvancePas" classname="CollisionPlaques.Tests.LecteurEtTexteTests" runstate="Runnable" seed="816120239" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000094" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1013" name="Fin_SArreteA100_EtRelanceDepuisZero" fullname="CollisionPlaques.Tests.LecteurEtTexteTests.Fin_SArreteA100_EtRelanceDepuisZero" methodname="Fin_SArreteA100_EtRelanceDepuisZero" classname="CollisionPlaques.Tests.LecteurEtTexteTests" runstate="Runnable" seed="137850582" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000076" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1011" name="Lecture_AvanceProportionnellementAuTemps" fullname="CollisionPlaques.Tests.LecteurEtTexteTests.Lecture_AvanceProportionnellementAuTemps" methodname="Lecture_AvanceProportionnellementAuTemps" classname="CollisionPlaques.Tests.LecteurEtTexteTests" runstate="Runnable" seed="1216650058" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000038" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1012" name="Pause_FigeLInstantPourComparer" fullname="CollisionPlaques.Tests.LecteurEtTexteTests.Pause_FigeLInstantPourComparer" methodname="Pause_FigeLInstantPourComparer" classname="CollisionPlaques.Tests.LecteurEtTexteTests" runstate="Runnable" seed="733968527" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000054" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1014" name="PlacementManuel_MetEnPause_EtBorne" fullname="CollisionPlaques.Tests.LecteurEtTexteTests.PlacementManuel_MetEnPause_EtBorne" methodname="PlacementManuel_MetEnPause_EtBorne" classname="CollisionPlaques.Tests.LecteurEtTexteTests" runstate="Runnable" seed="101745426" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000065" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1023" name="TexteNombre_PrefixeEtSuffixe" fullname="CollisionPlaques.Tests.LecteurEtTexteTests.TexteNombre_PrefixeEtSuffixe" methodname="TexteNombre_PrefixeEtSuffixe" classname="CollisionPlaques.Tests.LecteurEtTexteTests" runstate="Runnable" seed="1685284335" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000249" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1022" name="TexteNombre_VirguleFrancaise" fullname="CollisionPlaques.Tests.LecteurEtTexteTests.TexteNombre_VirguleFrancaise" classname="CollisionPlaques.Tests.LecteurEtTexteTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000725" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1015" name="TexteNombre_VirguleFrancaise(3.5f,1,&quot;3,5&quot;)" fullname="CollisionPlaques.Tests.LecteurEtTexteTests.TexteNombre_VirguleFrancaise(3.5f,1,&quot;3,5&quot;)" methodname="TexteNombre_VirguleFrancaise" classname="CollisionPlaques.Tests.LecteurEtTexteTests" runstate="Runnable" seed="1330992682" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000075" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1016" name="TexteNombre_VirguleFrancaise(17.5f,1,&quot;17,5&quot;)" fullname="CollisionPlaques.Tests.LecteurEtTexteTests.TexteNombre_VirguleFrancaise(17.5f,1,&quot;17,5&quot;)" methodname="TexteNombre_VirguleFrancaise" classname="CollisionPlaques.Tests.LecteurEtTexteTests" runstate="Runnable" seed="474925631" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000021" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1017" name="TexteNombre_VirguleFrancaise(0.0f,1,&quot;0,0&quot;)" fullname="CollisionPlaques.Tests.LecteurEtTexteTests.TexteNombre_VirguleFrancaise(0.0f,1,&quot;0,0&quot;)" methodname="TexteNombre_VirguleFrancaise" classname="CollisionPlaques.Tests.LecteurEtTexteTests" runstate="Runnable" seed="264108844" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000019" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1018" name="TexteNombre_VirguleFrancaise(30.0f,0,&quot;30&quot;)" fullname="CollisionPlaques.Tests.LecteurEtTexteTests.TexteNombre_VirguleFrancaise(30.0f,0,&quot;30&quot;)" methodname="TexteNombre_VirguleFrancaise" classname="CollisionPlaques.Tests.LecteurEtTexteTests" runstate="Runnable" seed="1474854556" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000019" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1019" name="TexteNombre_VirguleFrancaise(100.0f,0,&quot;100&quot;)" fullname="CollisionPlaques.Tests.LecteurEtTexteTests.TexteNombre_VirguleFrancaise(100.0f,0,&quot;100&quot;)" methodname="TexteNombre_VirguleFrancaise" classname="CollisionPlaques.Tests.LecteurEtTexteTests" runstate="Runnable" seed="915166621" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000021" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1020" name="TexteNombre_VirguleFrancaise(2.04f,1,&quot;2,0&quot;)" fullname="CollisionPlaques.Tests.LecteurEtTexteTests.TexteNombre_VirguleFrancaise(2.04f,1,&quot;2,0&quot;)" methodname="TexteNombre_VirguleFrancaise" classname="CollisionPlaques.Tests.LecteurEtTexteTests" runstate="Runnable" seed="1780219377" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000019" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1021" name="TexteNombre_VirguleFrancaise(-1.25f,2,&quot;-1,25&quot;)" fullname="CollisionPlaques.Tests.LecteurEtTexteTests.TexteNombre_VirguleFrancaise(-1.25f,2,&quot;-1,25&quot;)" methodname="TexteNombre_VirguleFrancaise" classname="CollisionPlaques.Tests.LecteurEtTexteTests" runstate="Runnable" seed="251175944" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000019" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1024" name="PaysageCreteTests" fullname="CollisionPlaques.Tests.PaysageCreteTests" classname="CollisionPlaques.Tests.PaysageCreteTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000805" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1025" name="AvantLeContact_PasDeRelief" fullname="CollisionPlaques.Tests.PaysageCreteTests.AvantLeContact_PasDeRelief" methodname="AvantLeContact_PasDeRelief" classname="CollisionPlaques.Tests.PaysageCreteTests" runstate="Runnable" seed="2105641229" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000093" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1028" name="Enveloppe_BorneeEtPositive" fullname="CollisionPlaques.Tests.PaysageCreteTests.Enveloppe_BorneeEtPositive" methodname="Enveloppe_BorneeEtPositive" classname="CollisionPlaques.Tests.PaysageCreteTests" runstate="Runnable" seed="1097632968" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000131" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1027" name="Enveloppe_ModuleLaHauteur_SansToucherAuRepos" fullname="CollisionPlaques.Tests.PaysageCreteTests.Enveloppe_ModuleLaHauteur_SansToucherAuRepos" methodname="Enveloppe_ModuleLaHauteur_SansToucherAuRepos" classname="CollisionPlaques.Tests.PaysageCreteTests" runstate="Runnable" seed="1646126815" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000060" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1026" name="FinDeCollision_CreteEtRacineSuiventLeModele" fullname="CollisionPlaques.Tests.PaysageCreteTests.FinDeCollision_CreteEtRacineSuiventLeModele" methodname="FinDeCollision_CreteEtRacineSuiventLeModele" classname="CollisionPlaques.Tests.PaysageCreteTests" runstate="Runnable" seed="519258956" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000087" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1029" name="ProfilAscenseurTests" fullname="CollisionPlaques.Tests.ProfilAscenseurTests" classname="CollisionPlaques.Tests.ProfilAscenseurTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.004196" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1036" name="ContourEtFaceCoincidentSurLesDeuxBlocs" fullname="CollisionPlaques.Tests.ProfilAscenseurTests.ContourEtFaceCoincidentSurLesDeuxBlocs" methodname="ContourEtFaceCoincidentSurLesDeuxBlocs" classname="CollisionPlaques.Tests.ProfilAscenseurTests" runstate="Runnable" seed="660574791" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.002790" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1035" name="EchelleEtRacineDistinctesDeLaProfondeur" fullname="CollisionPlaques.Tests.ProfilAscenseurTests.EchelleEtRacineDistinctesDeLaProfondeur" methodname="EchelleEtRacineDistinctesDeLaProfondeur" classname="CollisionPlaques.Tests.ProfilAscenseurTests" runstate="Runnable" seed="1978973028" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000084" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1034" name="ProfondeursDepuisLaSurface" fullname="CollisionPlaques.Tests.ProfilAscenseurTests.ProfondeursDepuisLaSurface" classname="CollisionPlaques.Tests.ProfilAscenseurTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000535" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1030" name="ProfondeursDepuisLaSurface(0.0f,35.0f)" fullname="CollisionPlaques.Tests.ProfilAscenseurTests.ProfondeursDepuisLaSurface(0.0f,35.0f)" methodname="ProfondeursDepuisLaSurface" classname="CollisionPlaques.Tests.ProfilAscenseurTests" runstate="Runnable" seed="1883028909" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000114" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1031" name="ProfondeursDepuisLaSurface(0.3f,35.0f)" fullname="CollisionPlaques.Tests.ProfilAscenseurTests.ProfondeursDepuisLaSurface(0.3f,35.0f)" methodname="ProfondeursDepuisLaSurface" classname="CollisionPlaques.Tests.ProfilAscenseurTests" runstate="Runnable" seed="1919749362" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000022" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1032" name="ProfondeursDepuisLaSurface(0.65f,52.5f)" fullname="CollisionPlaques.Tests.ProfilAscenseurTests.ProfondeursDepuisLaSurface(0.65f,52.5f)" methodname="ProfondeursDepuisLaSurface" classname="CollisionPlaques.Tests.ProfilAscenseurTests" runstate="Runnable" seed="982279242" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000020" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1033" name="ProfondeursDepuisLaSurface(1.0f,70.0f)" fullname="CollisionPlaques.Tests.ProfilAscenseurTests.ProfondeursDepuisLaSurface(1.0f,70.0f)" methodname="ProfondeursDepuisLaSurface" classname="CollisionPlaques.Tests.ProfilAscenseurTests" runstate="Runnable" seed="1623610374" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000021" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1038" name="UneVariationDuModeleNeDeplacePasLaCabine" fullname="CollisionPlaques.Tests.ProfilAscenseurTests.UneVariationDuModeleNeDeplacePasLaCabine" methodname="UneVariationDuModeleNeDeplacePasLaCabine" classname="CollisionPlaques.Tests.ProfilAscenseurTests" runstate="Runnable" seed="1593344822" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000097" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1037" name="VitesseConstanteArretPuisRetourSansDepassement" fullname="CollisionPlaques.Tests.ProfilAscenseurTests.VitesseConstanteArretPuisRetourSansDepassement" methodname="VitesseConstanteArretPuisRetourSansDepassement" classname="CollisionPlaques.Tests.ProfilAscenseurTests" runstate="Runnable" seed="1891524686" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000141" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1039" name="QuizCollisionTests" fullname="CollisionPlaques.Tests.QuizCollisionTests" classname="CollisionPlaques.Tests.QuizCollisionTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.001603" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1043" name="Quiz_BonnesReponsesLuesDansLeModele_SansChangerLaProgression" fullname="CollisionPlaques.Tests.QuizCollisionTests.Quiz_BonnesReponsesLuesDansLeModele_SansChangerLaProgression" methodname="Quiz_BonnesReponsesLuesDansLeModele_SansChangerLaProgression" classname="CollisionPlaques.Tests.QuizCollisionTests" runstate="Runnable" seed="719165068" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000573" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1044" name="Quiz_Score_EtEnchainement" fullname="CollisionPlaques.Tests.QuizCollisionTests.Quiz_Score_EtEnchainement" methodname="Quiz_Score_EtEnchainement" classname="CollisionPlaques.Tests.QuizCollisionTests" runstate="Runnable" seed="2070020981" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000156" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1042" name="Raccourcissement_Croissant" fullname="CollisionPlaques.Tests.QuizCollisionTests.Raccourcissement_Croissant" methodname="Raccourcissement_Croissant" classname="CollisionPlaques.Tests.QuizCollisionTests" runstate="Runnable" seed="595995512" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000272" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1041" name="Raccourcissement_FinDeCollision_Cloche_cos2" fullname="CollisionPlaques.Tests.QuizCollisionTests.Raccourcissement_FinDeCollision_Cloche_cos2" methodname="Raccourcissement_FinDeCollision_Cloche_cos2" classname="CollisionPlaques.Tests.QuizCollisionTests" runstate="Runnable" seed="838589060" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000044" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1040" name="Raccourcissement_NulAvantLeContact" fullname="CollisionPlaques.Tests.QuizCollisionTests.Raccourcissement_NulAvantLeContact" methodname="Raccourcissement_NulAvantLeContact" classname="CollisionPlaques.Tests.QuizCollisionTests" runstate="Runnable" seed="135425474" result="Passed" start-time="2026-12-19 12:09:01Z" end-time="2026-12-19 12:09:01Z" duration="0.000036" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: /Users/ahmedyassine/Library/Application Support/DefaultCompany/VR_Base_Template/TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
