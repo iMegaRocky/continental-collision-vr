@@ -132,3 +132,7 @@ To run the tests, open **Window > General > Test Runner**, choose **EditMode**, 
 - Made by Ahmed Yassine Metkoul, Master SDIA, Faculty of Sciences, Moulay Ismail University.
 - Elevation data: [GMRT](https://www.gmrt.org/), CC BY 4.0. The data was resampled and adapted for the scene.
 - Elevation data prepared with [BlenderGIS](https://github.com/domlysz/BlenderGIS).
+
+## License
+
+The original code and documents in `Assets/_Project` and `Documents` are under the [MIT License](LICENSE). Unity samples, TextMesh Pro and other third-party files keep their own licenses. The GMRT elevation data stays under CC BY 4.0.
